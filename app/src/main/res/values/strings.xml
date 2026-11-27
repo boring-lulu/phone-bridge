@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneBridge</string>
+    <string name="accessibility_label">PhoneBridge 控制服务</string>
+    <string name="accessibility_desc">仅用于让本机授权的 AI 助手读取屏幕上的控件并执行点击/输入。开启后可在任意页面读取界面内容，请仅在自有设备上使用。</string>
+</resources>

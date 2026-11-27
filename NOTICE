@@ -1,0 +1,21 @@
+PhoneBridge
+Copyright 2026 PhoneBridge contributors
+
+This product bundles/invokes "cloudflared", which is licensed under the
+Apache License 2.0:
+    https://github.com/cloudflare/cloudflared
+
+The Android packaging approach for cloudflared (executing a Go binary from
+nativeLibraryDir, and the equal-length byte patch of "/etc/resolv.conf"
+to "//proc/self/fd/0") was informed by the project:
+    roufsweb/cloudflared-android  (MIT License)
+    https://github.com/roufsweb/cloudflared-android
+No source code from that project is copied verbatim; the implementation here
+is written independently, and this notice is kept for attribution.
+
+The MCP tool contract design (compact UI tree fields, per-tool granularity)
+takes inspiration from:
+    danielealbano/android-remote-control-mcp  (GPL-3.0)
+    https://github.com/danielealbano/android-remote-control-mcp
+No GPL-licensed code is included in this repository; only interface ideas
+(which are not copyrightable expression) were referenced.

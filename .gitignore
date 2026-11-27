@@ -1,0 +1,18 @@
+# PhoneBridge 忽略规则
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# 绝不入库：签名与任何凭证
+*.jks
+*.keystore
+*.p12
+keystore.properties
+token*.txt
+*.log
+
+# 第三方二进制由脚本拉取（约 28MB），不入库
+app/src/main/jniLibs/arm64-v8a/libcloudflared.so

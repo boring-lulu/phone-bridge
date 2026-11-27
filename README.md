@@ -105,6 +105,21 @@ gradle assembleDebug                 # 或直接用 Android Studio 的 Build 菜
 - [ ] 多步脚本执行器（带中断与逐步确认）
 - [ ] 前台服务掉线自恢复的更强保活策略
 
+## 支持作者
+
+项目永久免费，也不打算上架收费，所有代码都在这个仓库里。如果它真的帮你省下了时间，可以这样支持它继续更新：
+
+- **请作者喝杯咖啡**：<https://github.com/sponsors/boring-lulu>（GitHub 官方赞助入口，金额随意，可随时取消）
+- **微信 / 支付宝赞赏**：见下方赞赏码
+- **点个 Star**：不花钱，但能让更多人看到这个项目
+
+<!-- 赞赏码：把两张图放到 assets/donate-wechat.png 与 assets/donate-alipay.png 后，取消下面这段注释 -->
+<!--
+| 微信 | 支付宝 |
+|:---:|:---:|
+| ![微信赞赏码](assets/donate-wechat.png) | ![支付宝赞赏码](assets/donate-alipay.png) |
+-->
+
 ## 许可证
 
 Apache-2.0，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。

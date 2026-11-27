@@ -1,5 +1,6 @@
-# 仓库右侧会显示 Sponsor 按钮
-github: [boring-lulu]
+# GitHub Sponsors 入口：在 Settings → Sponsors 完成开通（需绑定 Stripe 与税务信息）后，
+# 取消下面这行注释，仓库右侧会自动出现 Sponsor 按钮。开通前保持注释，避免死链。
+# github: [boring-lulu]
 
-# 如需加入其他渠道，取消注释并填入实际地址
-# custom: ['https://afdian.com/a/<你的主页>', 'https://你的博客/赞助']
+# 国内渠道（爱发电、面包多等）填完整 URL
+# custom: ['https://afdian.com/a/<你的主页>']

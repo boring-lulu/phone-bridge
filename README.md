@@ -109,16 +109,14 @@ gradle assembleDebug                 # 或直接用 Android Studio 的 Build 菜
 
 项目永久免费，也不打算上架收费，所有代码都在这个仓库里。如果它真的帮你省下了时间，可以这样支持它继续更新：
 
-- **请作者喝杯咖啡**：<https://github.com/sponsors/boring-lulu>（GitHub 官方赞助入口，金额随意，可随时取消）
-- **微信 / 支付宝赞赏**：见下方赞赏码
+- **微信赞赏**：扫下面的码，金额随意，1 元也算请我喝了一杯
 - **点个 Star**：不花钱，但能让更多人看到这个项目
 
-<!-- 赞赏码：把两张图放到 assets/donate-wechat.png 与 assets/donate-alipay.png 后，取消下面这段注释 -->
-<!--
-| 微信 | 支付宝 |
-|:---:|:---:|
-| ![微信赞赏码](assets/donate-wechat.png) | ![支付宝赞赏码](assets/donate-alipay.png) |
--->
+<p align="center">
+  <img src="assets/donate/wechat.png" width="240" alt="微信赞赏码：Buy me a coffee">
+</p>
+
+<p align="center"><sub>微信扫一扫 · 请我喝杯咖啡</sub></p>
 
 ## 许可证
 
